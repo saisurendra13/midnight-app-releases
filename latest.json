@@ -1,19 +1,19 @@
 {
-  "schema": 1,
-  "product": "Midnight",
-  "channel": "stable",
-  "version": "1.0.3-mid.2",
-  "code": 1000302,
-  "min_code": 1000302,
-  "released": "2026-12-03T00:00:00Z",
-  "rollout": 0,
-  "notes": "First build that can update itself. The update banner sits at the top of the window: it downloads in the background and installs when you press Restart. Nothing else changed.",
-  "assets": {
-    "win": {
-      "name": "Midnight-1.0.3.2-win.zip",
-      "url": "https://github.com/saisurendra13/midnight-app-releases/releases/download/v1.0.3.2/Midnight-1.0.3.2-win.zip",
-      "size": 0,
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    }
-  }
+    "schema":  1,
+    "product":  "Midnight",
+    "channel":  "stable",
+    "version":  "1.0.3-mid.2",
+    "code":  1000302,
+    "min_code":  1000300,
+    "released":  "2026-12-02T20:07:32Z",
+    "rollout":  0,
+    "notes":  "Update-ready baseline. Adds the in-app updater and rollback. Rollout stays at 0 until the live install is verified.",
+    "assets":  {
+                   "win":  {
+                               "name":  "Midnight-1.0.3.2-win.zip",
+                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v1.0.3.2/Midnight-1.0.3.2-win.zip",
+                               "size":  1803563391,
+                               "sha256":  "20E0469CFA737887416470648178D83222432EC7DC69565E8761DB0ECFC4037A"
+                           }
+               }
 }
