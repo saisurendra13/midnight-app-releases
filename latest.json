@@ -5,9 +5,9 @@
     "version":  "1.0.3-mid.2",
     "code":  1000302,
     "min_code":  1000300,
-    "released":  "2026-12-02T20:07:32Z",
-    "rollout":  0,
-    "notes":  "Update-ready baseline. Adds the in-app updater and rollback. Rollout stays at 0 until the live install is verified.",
+    "released":  "2026-12-02T20:27:47Z",
+    "rollout":  100,
+    "notes":  "Update-ready baseline. Adds the in-app updater and rollback.",
     "assets":  {
                    "win":  {
                                "name":  "Midnight-1.0.3.2-win.zip",
