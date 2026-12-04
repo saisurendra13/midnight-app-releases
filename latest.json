@@ -5,15 +5,15 @@
     "version":  "1.0.5-mid",
     "code":  1000500,
     "min_code":  1000300,
-    "released":  "2026-12-04T13:22:48Z",
+    "released":  "2026-12-04T18:53:31Z",
     "rollout":  100,
     "notes":  "Midnight 1.0.5.",
     "assets":  {
                    "win":  {
                                "name":  "Midnight-1.0.5-win.zip",
                                "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v1.0.5/Midnight-1.0.5-win.zip",
-                               "size":  1803516845,
-                               "sha256":  "C80223E1F317BBEA8F770A977DFDBBA42704704CE8ADB91089D2191335C9C8B2"
+                               "size":  1803516817,
+                               "sha256":  "7CBFD1172E058B797C9DAE3F0D82A947FDFC44C179B26341C0FCBCBB703A5984"
                            }
                }
 }
