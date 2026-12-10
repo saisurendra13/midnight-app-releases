@@ -2,18 +2,18 @@
     "schema":  1,
     "product":  "Midnight",
     "channel":  "stable",
-    "version":  "1.0.8-mid",
-    "code":  1000800,
+    "version":  "1.1.0-mid",
+    "code":  1010000,
     "min_code":  1000300,
-    "released":  "2026-12-09T22:40:54Z",
+    "released":  "2026-12-10T17:29:47Z",
     "rollout":  100,
-    "notes":  "Midnight 1.0.8.",
+    "notes":  "Midnight 1.1.0.",
     "assets":  {
                    "win":  {
-                               "name":  "Midnight-1.0.8-win.zip",
-                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v1.0.8/Midnight-1.0.8-win.zip",
-                               "size":  1810715498,
-                               "sha256":  "2374DDA80623B592FA04BD69BE43DDB15FB58E76645A83395AC557B47E0ABBE6"
+                               "name":  "Midnight-1.1.0-win.zip",
+                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v1.1.0/Midnight-1.1.0-win.zip",
+                               "size":  1810859048,
+                               "sha256":  "5122D31538C553011676E9884DF6A3615DC45888AAA50EB72BE94D12F20FE694"
                            }
                }
 }
