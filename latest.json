@@ -2,18 +2,18 @@
     "schema":  1,
     "product":  "Midnight",
     "channel":  "stable",
-    "version":  "2.0.0-mid",
-    "code":  2000000,
-    "min_code":  1000300,
-    "released":  "2026-12-13T00:20:46Z",
+    "version":  "2.0.1-mid",
+    "code":  2000100,
+    "min_code":  2000000,
+    "released":  "2026-12-13T15:36:26Z",
     "rollout":  100,
-    "notes":  "Midnight 2.0.0: launcher + engine, Gemini setup, gate off.",
+    "notes":  "Midnight 2.0.1: pack unpack fallback and clearer pack errors.",
     "assets":  {
                    "win":  {
-                               "name":  "Midnight-2.0.0-win.zip",
-                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v2.0.0/Midnight-2.0.0-win.zip",
-                               "size":  1814867253,
-                               "sha256":  "0A50795D6BBAB905E282F4E6B0EC5F277D2BC1842FE6CF133208532AA9492103"
+                               "name":  "Midnight-2.0.1-win.zip",
+                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v2.0.1/Midnight-2.0.1-win.zip",
+                               "size":  1814870009,
+                               "sha256":  "D1D411FD37EAB70C56FFA19E4E4A4BA1A4D3058873581FC6AF10A5415E35652A"
                            }
                }
 }
