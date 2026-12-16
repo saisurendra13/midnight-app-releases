@@ -2,18 +2,18 @@
     "schema":  1,
     "product":  "Midnight",
     "channel":  "stable",
-    "version":  "2.0.1-mid",
-    "code":  2000100,
+    "version":  "2.0.5-mid",
+    "code":  2000500,
     "min_code":  2000000,
-    "released":  "2026-12-13T15:36:26Z",
+    "released":  "2026-12-16T01:38:42Z",
     "rollout":  100,
-    "notes":  "Midnight 2.0.1: pack unpack fallback and clearer pack errors.",
+    "notes":  "Midnight 2.0.5: GPT/Codex, Kokoro voice, faster renders, marked export.",
     "assets":  {
                    "win":  {
-                               "name":  "Midnight-2.0.1-win.zip",
-                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v2.0.1/Midnight-2.0.1-win.zip",
-                               "size":  1814870009,
-                               "sha256":  "D1D411FD37EAB70C56FFA19E4E4A4BA1A4D3058873581FC6AF10A5415E35652A"
+                               "name":  "Midnight-2.0.5-win.zip",
+                               "url":  "https://github.com/saisurendra13/midnight-app-releases/releases/download/v2.0.5/Midnight-2.0.5-win.zip",
+                               "size":  1815063865,
+                               "sha256":  "AE34BD53BB2987CD7FE13011AD2768FCA787F97AD11D563D9C1846F5ECD1FBE8"
                            }
                }
 }
